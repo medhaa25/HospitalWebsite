@@ -11,7 +11,7 @@ function App() {
   return (
     <Box display="flex" flexDirection="column" minH="100vh">
       <Navbar />
-      <Box as="main" flex="1" pt="75px">
+      <Box as="main" flex="1">
         {/* your page content goes here */}
         <HeroSection/>
         <ServicesSection/>

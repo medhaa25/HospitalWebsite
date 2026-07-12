@@ -34,20 +34,22 @@ const DEPARTMENTS = [
 // ─── Tokens ───────────────────────────────────────────────────────────────────
 
 const T = {
-  bg:          "#0D1F2D",
-  accent:      "#4682A9",
-  light:       "#91C8E4",
-  mid:         "#749BC2",
+  bg:          "#12163A",
+  accent:      "#6B3FA0",
+  light:       "#B18AD1",
+  mid:         "#9B6FC2",
+  emergency:   "#E4322E",
+  emergencyLight: "#F4A199",
   cardBg:      "rgba(255,255,255,0.04)",
-  cardBorder:  "rgba(145,200,228,0.12)",
-  iconBg:      "rgba(70,130,169,0.18)",
-  iconBorder:  "rgba(70,130,169,0.30)",
+  cardBorder:  "rgba(107,63,160,0.16)",
+  iconBg:      "rgba(107,63,160,0.18)",
+  iconBorder:  "rgba(107,63,160,0.32)",
   muted:       "rgba(255,255,255,0.50)",
   faint:       "rgba(255,255,255,0.35)",
   divider:     "rgba(255,255,255,0.07)",
   rowBorder:   "rgba(255,255,255,0.06)",
   inputBg:     "rgba(255,255,255,0.05)",
-  inputBorder: "rgba(145,200,228,0.15)",
+  inputBorder: "rgba(107,63,160,0.18)",
 };
 
 // ─── Shared input CSS (native elements) ───────────────────────────────────────
@@ -79,7 +81,7 @@ const nativeSelectStyle: React.CSSProperties = {
   ...nativeInputStyle,
   appearance: "none",
   cursor: "pointer",
-  background: "#1A3347",
+  background: "#1E2354",
 };
 
 // ─── Small helpers ─────────────────────────────────────────────────────────────
@@ -136,9 +138,9 @@ function Badge24() {
       fontWeight="700"
       letterSpacing="0.1em"
       style={{
-        background: "rgba(70,130,169,0.25)",
+        background: "rgba(107,63,160,0.25)",
         color: T.light,
-        border: "1px solid rgba(145,200,228,0.25)",
+        border: "1px solid rgba(177,138,209,0.25)",
         textTransform: "uppercase" as const,
       }}
     >
@@ -160,17 +162,17 @@ function EmergencyStrip() {
         borderRadius="16px"
         p={{ base: 5, md: 7 }}
         border="1px solid"
-        borderColor="rgba(145,200,228,0.20)"
+        borderColor="rgba(244,161,153,0.20)"
         style={{
-          background: "linear-gradient(135deg, rgba(70,130,169,0.22), rgba(44,95,130,0.22))",
+          background: "linear-gradient(135deg, rgba(228,50,46,0.20), rgba(157,23,20,0.20))",
         }}
       >
         <HStack gap={4}>
           <Box position="relative">
             <Flex
               w="44px" h="44px" borderRadius="full"
-              bg="rgba(145,200,228,0.15)"
-              border="1px solid" borderColor="rgba(145,200,228,0.30)"
+              bg="rgba(244,161,153,0.15)"
+              border="1px solid" borderColor="rgba(244,161,153,0.30)"
               align="center" justify="center" fontSize="20px"
             >
               🚑
@@ -180,8 +182,8 @@ function EmergencyStrip() {
               inset="-6px"
               borderRadius="full"
               border="1.5px solid"
-              borderColor="rgba(145,200,228,0.25)"
-              sx={{
+              borderColor="rgba(244,161,153,0.25)"
+              css={{
                 animation: "pulseRing 2s ease-in-out infinite",
                 "@keyframes pulseRing": {
                   "0%, 100%": { transform: "scale(1)", opacity: 0.4 },
@@ -205,10 +207,10 @@ function EmergencyStrip() {
 
         <Button
           h="44px" px={8} borderRadius="full"
-          bgGradient={`linear(135deg, ${T.accent}, ${T.light})`}
+          bgGradient={`linear(135deg, ${T.emergency}, ${T.emergencyLight})`}
           color="white" fontSize="13px" fontWeight="700" letterSpacing="0.06em"
-          boxShadow="0 4px 20px rgba(70,130,169,0.40)"
-          _hover={{ transform: "translateY(-2px)", boxShadow: "0 8px 28px rgba(70,130,169,0.55)" }}
+          boxShadow="0 4px 20px rgba(228,50,46,0.40)"
+          _hover={{ transform: "translateY(-2px)", boxShadow: "0 8px 28px rgba(228,50,46,0.55)" }}
           _active={{ transform: "translateY(0)" }}
           transition="all 0.2s ease"
           whiteSpace="nowrap"
@@ -280,7 +282,7 @@ function HoursAndLocationCard() {
       <Flex
         h="160px" borderRadius="12px" direction="column"
         align="center" justify="center" gap={2} mb={4}
-        bg="rgba(70,130,169,0.08)" border="1px solid" borderColor="rgba(70,130,169,0.15)"
+        bg="rgba(107,63,160,0.08)" border="1px solid" borderColor="rgba(107,63,160,0.18)"
       >
         <Text fontSize="28px">📍</Text>
         <Text fontSize="14px" color="rgba(255,255,255,0.75)" fontWeight="500" textAlign="center" lineHeight="1.5">
@@ -293,9 +295,9 @@ function HoursAndLocationCard() {
 
       <Button
         w="100%" h="44px" borderRadius="10px"
-        bg="rgba(70,130,169,0.20)" border="1px solid" borderColor="rgba(70,130,169,0.35)"
+        bg="rgba(107,63,160,0.20)" border="1px solid" borderColor="rgba(107,63,160,0.35)"
         color={T.light} fontSize="13px" fontWeight="600" letterSpacing="0.04em"
-        _hover={{ bg: "rgba(70,130,169,0.35)", borderColor: "rgba(145,200,228,0.5)" }}
+        _hover={{ bg: "rgba(107,63,160,0.35)", borderColor: "rgba(177,138,209,0.5)" }}
         _active={{ transform: "scale(0.98)" }}
         transition="all 0.18s ease"
       >
@@ -388,8 +390,8 @@ function AppointmentForm() {
             h="48px" px={9} borderRadius="full"
             bgGradient={`linear(135deg, ${T.accent}, ${T.light})`}
             color="white" fontSize="14px" fontWeight="700" letterSpacing="0.05em"
-            boxShadow="0 4px 20px rgba(70,130,169,0.35)"
-            _hover={{ transform: "translateY(-2px)", boxShadow: "0 8px 28px rgba(70,130,169,0.50)" }}
+            boxShadow="0 4px 20px rgba(107,63,160,0.35)"
+            _hover={{ transform: "translateY(-2px)", boxShadow: "0 8px 28px rgba(107,63,160,0.50)" }}
             _active={{ transform: "translateY(0)" }}
             transition="all 0.2s ease"
           >
@@ -413,7 +415,7 @@ export default function ContactPage() {
       {/* Top rule */}
       <Box
         position="absolute" top="0" left="0" right="0" h="3px" zIndex={2}
-        bgGradient="linear(to-r, #4682A9, #91C8E4, #749BC2)"
+        bgGradient="linear(to-r, #1E2A6E, #6B3FA0, #E4322E)"
       />
 
       {/* Grid texture */}
@@ -421,8 +423,8 @@ export default function ContactPage() {
         position="absolute" inset="0" zIndex={0} opacity={0.03}
         style={{
           backgroundImage: `
-            linear-gradient(rgba(145,200,228,1) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(145,200,228,1) 1px, transparent 1px)
+            linear-gradient(rgba(177,138,209,1) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(177,138,209,1) 1px, transparent 1px)
           `,
           backgroundSize: "48px 48px",
         }}
@@ -435,7 +437,7 @@ export default function ContactPage() {
           <Flex align="center" gap={3} mb={5}>
             <Box w="24px" h="2px" bg={T.light} borderRadius="full" />
             <Text fontSize="11px" fontWeight="700" letterSpacing="0.2em" textTransform="uppercase" color={T.light}>
-              Shivalik Hills Hospital · Uttarakhand
+              Uttara Care Hospital · Uttarakhand
             </Text>
           </Flex>
           <Text
@@ -467,14 +469,8 @@ export default function ContactPage() {
           <EmergencyStrip />
           <ContactCard />
           <HoursAndLocationCard />
-          <AppointmentForm />
+          {/* <AppointmentForm /> */}
         </Box>
-
-        {/* Footer */}
-        <Text textAlign="center" fontSize="12px" color="rgba(255,255,255,0.25)" pb={8}>
-          Shivalik Hills Hospital &nbsp;·&nbsp; NABH Accredited &nbsp;·&nbsp;
-          <Text as="span" color="rgba(255,255,255,0.40)">Established 2004</Text>
-        </Text>
 
       </Box>
     </Box>

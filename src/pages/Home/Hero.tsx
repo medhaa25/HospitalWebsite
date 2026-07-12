@@ -11,9 +11,9 @@ const slides = [
     ctaSecondary: "Our Services",
     stat: { value: "24/7", label: "Emergency Response" },
     tag: "Emergency Ready",
-    accent: "#4682A9",
-    light: "#91C8E4",
-    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(70,130,169,0.18) 0%, transparent 70%)",
+    accent: "#E4322E",
+    light: "#1E2A6E",
+    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(228,50,46,0.08) 0%, transparent 70%)",
   },
   {
     id: 2,
@@ -24,9 +24,9 @@ const slides = [
     ctaSecondary: "Specialties",
     stat: { value: "40+", label: "Specialist Doctors" },
     tag: "Multi-Specialty",
-    accent: "#749BC2",
-    light: "#91C8E4",
-    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(116,155,194,0.18) 0%, transparent 70%)",
+    accent: "#1E2A6E",
+    light: "#6B3FA0",
+    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(30,42,110,0.08) 0%, transparent 70%)",
   },
   {
     id: 3,
@@ -37,9 +37,9 @@ const slides = [
     ctaSecondary: "Lab Services",
     stat: { value: "Same Day", label: "Lab Reports" },
     tag: "NABL Certified Lab",
-    accent: "#2C5F82",
-    light: "#749BC2",
-    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(44,95,130,0.2) 0%, transparent 70%)",
+    accent: "#6B3FA0",
+    light: "#1E2A6E",
+    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(107,63,160,0.08) 0%, transparent 70%)",
   },
   {
     id: 4,
@@ -50,9 +50,9 @@ const slides = [
     ctaSecondary: "Pediatrics",
     stat: { value: "2000+", label: "Safe Deliveries" },
     tag: "NABH Accredited",
-    accent: "#4682A9",
-    light: "#91C8E4",
-    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(70,130,169,0.18) 0%, transparent 70%)",
+    accent: "#1E2A6E",
+    light: "#6B3FA0",
+    bgPattern: "radial-gradient(ellipse 80% 60% at 70% 50%, rgba(30,42,110,0.08) 0%, transparent 70%)",
   },
 ];
 
@@ -62,51 +62,51 @@ function SlideIllustration({ index, visible }: { index: number; visible: boolean
   const illustrations = [
     // Slide 1 — Cross / Emergency
     <svg key="1" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="200" cy="200" r="180" stroke="#4682A9" strokeWidth="1" strokeDasharray="6 6" opacity="0.3" />
-      <circle cx="200" cy="200" r="130" stroke="#91C8E4" strokeWidth="1" opacity="0.2" />
-      <rect x="170" y="100" width="60" height="200" rx="12" fill="#4682A9" opacity="0.15" />
-      <rect x="100" y="170" width="200" height="60" rx="12" fill="#4682A9" opacity="0.15" />
-      <rect x="178" y="108" width="44" height="184" rx="8" fill="#91C8E4" opacity="0.25" />
-      <rect x="108" y="178" width="184" height="44" rx="8" fill="#91C8E4" opacity="0.25" />
-      <circle cx="200" cy="200" r="30" fill="#4682A9" opacity="0.4" />
-      <circle cx="200" cy="200" r="18" fill="#91C8E4" opacity="0.7" />
+      <circle cx="200" cy="200" r="180" stroke="#1E2A6E" strokeWidth="1" strokeDasharray="6 6" opacity="0.25" />
+      <circle cx="200" cy="200" r="130" stroke="#8B5A9E" strokeWidth="1" opacity="0.2" />
+      <rect x="170" y="100" width="60" height="200" rx="12" fill="#E4322E" opacity="0.12" />
+      <rect x="100" y="170" width="200" height="60" rx="12" fill="#E4322E" opacity="0.12" />
+      <rect x="178" y="108" width="44" height="184" rx="8" fill="#6B3FA0" opacity="0.22" />
+      <rect x="108" y="178" width="184" height="44" rx="8" fill="#6B3FA0" opacity="0.22" />
+      <circle cx="200" cy="200" r="30" fill="#E4322E" opacity="0.35" />
+      <circle cx="200" cy="200" r="18" fill="#6B3FA0" opacity="0.6" />
       {[0,60,120,180,240,300].map((deg, i) => (
-        <circle key={i} cx={200 + 155 * Math.cos((deg * Math.PI) / 180)} cy={200 + 155 * Math.sin((deg * Math.PI) / 180)} r="5" fill="#91C8E4" opacity="0.5" />
+        <circle key={i} cx={200 + 155 * Math.cos((deg * Math.PI) / 180)} cy={200 + 155 * Math.sin((deg * Math.PI) / 180)} r="5" fill="#6B3FA0" opacity="0.45" />
       ))}
     </svg>,
     // Slide 2 — Heart / Cardio
     <svg key="2" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="200" cy="200" r="170" stroke="#749BC2" strokeWidth="1" strokeDasharray="4 8" opacity="0.3" />
-      <path d="M200 290 C200 290 100 220 100 155 C100 120 130 100 165 110 C180 115 195 130 200 145 C205 130 220 115 235 110 C270 100 300 120 300 155 C300 220 200 290 200 290Z" fill="#4682A9" opacity="0.15" stroke="#749BC2" strokeWidth="1.5" opacity="0.4" />
-      <path d="M200 270 C200 270 115 210 115 155 C115 128 140 112 168 122 C181 127 195 140 200 153 C205 140 219 127 232 122 C260 112 285 128 285 155 C285 210 200 270 200 270Z" fill="#91C8E4" opacity="0.2" />
-      <polyline points="120,200 150,200 165,170 185,230 205,185 220,215 235,200 280,200" stroke="#91C8E4" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" opacity="0.8" />
+      <circle cx="200" cy="200" r="170" stroke="#6B3FA0" strokeWidth="1" strokeDasharray="4 8" opacity="0.25" />
+      <path d="M200 290 C200 290 100 220 100 155 C100 120 130 100 165 110 C180 115 195 130 200 145 C205 130 220 115 235 110 C270 100 300 120 300 155 C300 220 200 290 200 290Z" fill="#1E2A6E" opacity="0.12" stroke="#6B3FA0" strokeWidth="1.5" opacity="0.35" />
+      <path d="M200 270 C200 270 115 210 115 155 C115 128 140 112 168 122 C181 127 195 140 200 153 C205 140 219 127 232 122 C260 112 285 128 285 155 C285 210 200 270 200 270Z" fill="#8B5A9E" opacity="0.18" />
+      <polyline points="120,200 150,200 165,170 185,230 205,185 220,215 235,200 280,200" stroke="#1E2A6E" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" opacity="0.7" />
     </svg>,
     // Slide 3 — Microscope / Lab
     <svg key="3" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="200" cy="200" r="175" stroke="#2C5F82" strokeWidth="1" strokeDasharray="3 9" opacity="0.4" />
+      <circle cx="200" cy="200" r="175" stroke="#6B3FA0" strokeWidth="1" strokeDasharray="3 9" opacity="0.3" />
       {[0,1,2,3,4,5,6,7].map((i) => (
-        <circle key={i} cx={200 + 120 * Math.cos((i * 45 * Math.PI) / 180)} cy={200 + 120 * Math.sin((i * 45 * Math.PI) / 180)} r="8" fill="#749BC2" opacity={0.2 + i * 0.05} />
+        <circle key={i} cx={200 + 120 * Math.cos((i * 45 * Math.PI) / 180)} cy={200 + 120 * Math.sin((i * 45 * Math.PI) / 180)} r="8" fill="#6B3FA0" opacity={0.15 + i * 0.04} />
       ))}
-      <circle cx="200" cy="200" r="70" stroke="#749BC2" strokeWidth="1.5" opacity="0.3" />
-      <circle cx="200" cy="200" r="45" stroke="#91C8E4" strokeWidth="1" opacity="0.4" />
-      <circle cx="200" cy="200" r="22" fill="#2C5F82" opacity="0.35" />
-      <circle cx="200" cy="200" r="10" fill="#91C8E4" opacity="0.7" />
-      <line x1="200" y1="100" x2="200" y2="140" stroke="#91C8E4" strokeWidth="2" opacity="0.6" />
-      <line x1="200" y1="260" x2="200" y2="300" stroke="#91C8E4" strokeWidth="2" opacity="0.6" />
-      <line x1="100" y1="200" x2="140" y2="200" stroke="#91C8E4" strokeWidth="2" opacity="0.6" />
-      <line x1="260" y1="200" x2="300" y2="200" stroke="#91C8E4" strokeWidth="2" opacity="0.6" />
+      <circle cx="200" cy="200" r="70" stroke="#6B3FA0" strokeWidth="1.5" opacity="0.25" />
+      <circle cx="200" cy="200" r="45" stroke="#8B5A9E" strokeWidth="1" opacity="0.35" />
+      <circle cx="200" cy="200" r="22" fill="#1E2A6E" opacity="0.3" />
+      <circle cx="200" cy="200" r="10" fill="#6B3FA0" opacity="0.6" />
+      <line x1="200" y1="100" x2="200" y2="140" stroke="#8B5A9E" strokeWidth="2" opacity="0.5" />
+      <line x1="200" y1="260" x2="200" y2="300" stroke="#8B5A9E" strokeWidth="2" opacity="0.5" />
+      <line x1="100" y1="200" x2="140" y2="200" stroke="#8B5A9E" strokeWidth="2" opacity="0.5" />
+      <line x1="260" y1="200" x2="300" y2="200" stroke="#8B5A9E" strokeWidth="2" opacity="0.5" />
     </svg>,
     // Slide 4 — Baby / Maternity
     <svg key="4" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="200" cy="200" r="175" stroke="#4682A9" strokeWidth="1" strokeDasharray="5 7" opacity="0.25" />
-      <circle cx="200" cy="185" r="95" fill="#4682A9" opacity="0.1" stroke="#91C8E4" strokeWidth="1.5" opacity="0.3" />
-      <circle cx="200" cy="145" r="38" fill="#91C8E4" opacity="0.2" stroke="#749BC2" strokeWidth="1" />
-      <circle cx="200" cy="145" r="22" fill="#91C8E4" opacity="0.35" />
-      <path d="M145 210 Q145 260 200 270 Q255 260 255 210 Q255 185 200 182 Q145 185 145 210Z" fill="#4682A9" opacity="0.2" stroke="#91C8E4" strokeWidth="1.5" opacity="0.4" />
-      <path d="M160 255 Q155 285 170 295" stroke="#749BC2" strokeWidth="2" strokeLinecap="round" opacity="0.5" />
-      <path d="M240 255 Q245 285 230 295" stroke="#749BC2" strokeWidth="2" strokeLinecap="round" opacity="0.5" />
+      <circle cx="200" cy="200" r="175" stroke="#1E2A6E" strokeWidth="1" strokeDasharray="5 7" opacity="0.2" />
+      <circle cx="200" cy="185" r="95" fill="#1E2A6E" opacity="0.08" stroke="#8B5A9E" strokeWidth="1.5" opacity="0.25" />
+      <circle cx="200" cy="145" r="38" fill="#8B5A9E" opacity="0.18" stroke="#6B3FA0" strokeWidth="1" />
+      <circle cx="200" cy="145" r="22" fill="#8B5A9E" opacity="0.3" />
+      <path d="M145 210 Q145 260 200 270 Q255 260 255 210 Q255 185 200 182 Q145 185 145 210Z" fill="#1E2A6E" opacity="0.15" stroke="#8B5A9E" strokeWidth="1.5" opacity="0.35" />
+      <path d="M160 255 Q155 285 170 295" stroke="#6B3FA0" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
+      <path d="M240 255 Q245 285 230 295" stroke="#6B3FA0" strokeWidth="2" strokeLinecap="round" opacity="0.45" />
       {[0,72,144,216,288].map((deg, i) => (
-        <circle key={i} cx={200 + 160 * Math.cos((deg * Math.PI) / 180)} cy={200 + 160 * Math.sin((deg * Math.PI) / 180)} r="4" fill="#91C8E4" opacity="0.4" />
+        <circle key={i} cx={200 + 160 * Math.cos((deg * Math.PI) / 180)} cy={200 + 160 * Math.sin((deg * Math.PI) / 180)} r="4" fill="#8B5A9E" opacity="0.35" />
       ))}
     </svg>,
   ];
@@ -156,7 +156,7 @@ export default function HeroSection() {
       as="section"
       position="relative"
       minH="100vh"
-      bg="#0D1F2D"
+      bg="#FAF9F6"
       overflow="hidden"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -164,7 +164,10 @@ export default function HeroSection() {
       {/* ── Background gradient (per slide) ── */}
       <Box
         position="absolute"
-        inset="0"
+        top="0"
+        left="0"
+        right="0"
+        bottom="0"
         style={{ background: slide.bgPattern }}
         transition="background 0.8s ease"
         zIndex={0}
@@ -178,8 +181,8 @@ export default function HeroSection() {
         opacity={0.035}
         style={{
           backgroundImage: `
-            linear-gradient(rgba(145,200,228,1) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(145,200,228,1) 1px, transparent 1px)
+            linear-gradient(rgba(30,42,110,1) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(30,42,110,1) 1px, transparent 1px)
           `,
           backgroundSize: "48px 48px",
         }}
@@ -192,7 +195,7 @@ export default function HeroSection() {
         left="0"
         right="0"
         h="3px"
-        bgGradient="linear(to-r, #4682A9, #91C8E4, #749BC2)"
+        bgGradient="linear(to-r, #1E2A6E, #6B3FA0, #E4322E)"
         zIndex={2}
       />
 
@@ -226,13 +229,13 @@ export default function HeroSection() {
             mb={5}
           >
             <HStack gap={3}>
-              <Box w="24px" h="2px" bg={slide.light} borderRadius="full" />
+              <Box w="24px" h="2px" bg={slide.accent} borderRadius="full" />
               <Text
                 fontSize="11px"
                 fontWeight="700"
                 letterSpacing="0.2em"
                 textTransform="uppercase"
-                color={slide.light}
+                color={slide.accent}
               >
                 {slide.eyebrow}
               </Text>
@@ -250,19 +253,14 @@ export default function HeroSection() {
               as="h1"
               fontSize={{ base: "4xl", md: "6xl", lg: "7xl" }}
               fontWeight="800"
-              color="white"
+              color="#1E2A6E"
               lineHeight="1.0"
               letterSpacing="-0.02em"
               whiteSpace="pre-line"
-              sx={{
-                "& span": {
-                  color: slide.light,
-                }
-              }}
             >
               {slide.headline.split("\n").map((line, i, arr) =>
                 i === arr.length - 1 ? (
-                  <span key={i} style={{ color: slide.light }}>{line}</span>
+                  <span key={i} style={{ color: slide.accent }}>{line}</span>
                 ) : (
                   <span key={i}>{line}{"\n"}</span>
                 )
@@ -279,7 +277,7 @@ export default function HeroSection() {
           >
             <Text
               fontSize={{ base: "sm", md: "md" }}
-              color="whiteAlpha.600"
+              color="rgba(30, 42, 110, 0.65)"
               lineHeight="1.8"
               maxW="440px"
             >
@@ -303,11 +301,11 @@ export default function HeroSection() {
                 fontWeight="700"
                 letterSpacing="0.04em"
                 color="white"
-                bgGradient={`linear(135deg, ${slide.accent}, ${slide.light})`}
-                boxShadow={`0 4px 24px ${slide.accent}55`}
+                bgGradient={`linear(135deg, ${slide.light}, ${slide.accent})`}
+                boxShadow={`0 4px 24px ${slide.accent}44`}
                 _hover={{
                   transform: "translateY(-2px)",
-                  boxShadow: `0 8px 32px ${slide.accent}77`,
+                  boxShadow: `0 8px 32px ${slide.accent}66`,
                 }}
                 _active={{ transform: "translateY(0)" }}
                 transition="all 0.2s ease"
@@ -320,12 +318,12 @@ export default function HeroSection() {
                 borderRadius="full"
                 fontSize="sm"
                 fontWeight="600"
-                color={slide.light}
+                color={slide.accent}
                 variant="outline"
-                borderColor={`${slide.light}44`}
+                borderColor={`${slide.accent}44`}
                 _hover={{
-                  bg: `${slide.accent}18`,
-                  borderColor: slide.light,
+                  bg: `${slide.accent}0D`,
+                  borderColor: slide.accent,
                   transform: "translateY(-1px)",
                 }}
                 _active={{ transform: "translateY(0)" }}
@@ -348,19 +346,19 @@ export default function HeroSection() {
               py={3}
               borderRadius="full"
               border="1px solid"
-              borderColor="whiteAlpha.100"
-              bg="whiteAlpha.50"
+              borderColor="rgba(30, 42, 110, 0.1)"
+              bg="rgba(255, 255, 255, 0.7)"
               display="inline-flex"
-              sx={{ backdropFilter: "blur(8px)" }}
+              css={{ backdropFilter: "blur(8px)" }}
             >
-              <Box w="8px" h="8px" borderRadius="full" bg={slide.light} flexShrink={0}
-                sx={{ animation: "pulse-dot 2s infinite" }}
+              <Box w="8px" h="8px" borderRadius="full" bg={slide.accent} flexShrink={0}
+                css={{ animation: "pulse-dot 2s infinite" }}
               />
-              <Text fontSize="xl" fontWeight="800" color="white" lineHeight="1">
+              <Text fontSize="xl" fontWeight="800" color="#1E2A6E" lineHeight="1">
                 {slide.stat.value}
               </Text>
-              <Box w="1px" h="18px" bg="whiteAlpha.200" />
-              <Text fontSize="xs" color="whiteAlpha.600" letterSpacing="0.08em" textTransform="uppercase">
+              <Box w="1px" h="18px" bg="rgba(30, 42, 110, 0.15)" />
+              <Text fontSize="xs" color="rgba(30, 42, 110, 0.55)" letterSpacing="0.08em" textTransform="uppercase">
                 {slide.stat.label}
               </Text>
               <Badge
@@ -370,10 +368,10 @@ export default function HeroSection() {
                 fontSize="9px"
                 fontWeight="700"
                 letterSpacing="0.1em"
-                bg={`${slide.accent}33`}
-                color={slide.light}
+                bg={`${slide.accent}1A`}
+                color={slide.accent}
                 border="1px solid"
-                borderColor={`${slide.light}33`}
+                borderColor={`${slide.accent}33`}
               >
                 {slide.tag}
               </Badge>
@@ -410,8 +408,8 @@ export default function HeroSection() {
           justify="space-between"
         >
           {/* Slide counter */}
-          <Text fontSize="xs" color="whiteAlpha.400" letterSpacing="0.12em">
-            <Text as="span" color="whiteAlpha.700" fontWeight="700">{String(current + 1).padStart(2, "0")}</Text>
+          <Text fontSize="xs" color="rgba(30, 42, 110, 0.4)" letterSpacing="0.12em">
+            <Text as="span" color="rgba(30, 42, 110, 0.75)" fontWeight="700">{String(current + 1).padStart(2, "0")}</Text>
             {" / "}
             {String(slides.length).padStart(2, "0")}
           </Text>
@@ -426,9 +424,9 @@ export default function HeroSection() {
                 h="3px"
                 w={i === current ? "32px" : "16px"}
                 borderRadius="full"
-                bg={i === current ? "#91C8E4" : "whiteAlpha.300"}
+                bg={i === current ? "#6B3FA0" : "rgba(30, 42, 110, 0.18)"}
                 transition="all 0.35s ease"
-                _hover={{ bg: i === current ? "#91C8E4" : "whiteAlpha.500" }}
+                _hover={{ bg: i === current ? "#6B3FA0" : "rgba(30, 42, 110, 0.3)" }}
                 cursor="pointer"
                 border="none"
                 p={0}
@@ -450,15 +448,15 @@ export default function HeroSection() {
                 h="38px"
                 borderRadius="full"
                 border="1px solid"
-                borderColor="whiteAlpha.200"
-                color="whiteAlpha.600"
+                borderColor="rgba(30, 42, 110, 0.15)"
+                color="rgba(30, 42, 110, 0.55)"
                 display="flex"
                 alignItems="center"
                 justifyContent="center"
                 fontSize="md"
                 cursor="pointer"
                 bg="transparent"
-                _hover={{ borderColor: "#91C8E4", color: "#91C8E4", bg: "whiteAlpha.50" }}
+                _hover={{ borderColor: "#6B3FA0", color: "#6B3FA0", bg: "rgba(107, 63, 160, 0.06)" }}
                 transition="all 0.18s ease"
               >
                 {label}
@@ -469,10 +467,10 @@ export default function HeroSection() {
       </Box>
 
       {/* ── Progress bar ── */}
-      <Box position="absolute" bottom="0" left="0" right="0" h="2px" bg="whiteAlpha.100" zIndex={2}>
+      <Box position="absolute" bottom="0" left="0" right="0" h="2px" bg="rgba(30, 42, 110, 0.08)" zIndex={2}>
         <Box
           h="100%"
-          bgGradient="linear(to-r, #4682A9, #91C8E4)"
+          bgGradient="linear(to-r, #1E2A6E, #6B3FA0)"
           style={{
             width: `${((current + 1) / slides.length) * 100}%`,
             transition: "width 0.5s ease",

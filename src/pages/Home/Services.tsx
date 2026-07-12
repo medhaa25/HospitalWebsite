@@ -21,7 +21,7 @@ const services = [
     title: "Emergency Care",
     desc: "Round-the-clock trauma response, resuscitation, and critical stabilisation — fully equipped ER with on-call specialists.",
     highlights: ["24 / 7 Availability", "Trauma Unit", "Rapid Response"],
-    accent: "#C0392B",
+    accent: "#E4322E",
     bg: "#FEF2F2",
     tagBg: "#FECACA",
     tagColor: "#991B1B",
@@ -38,7 +38,7 @@ const services = [
     title: "Cardiology",
     desc: "Advanced cardiac diagnostics, echocardiography, stress tests, and intervention — your heart health in expert hands.",
     highlights: ["ECG & Echo", "Angiography", "Cardiac ICU"],
-    accent: "#4682A9",
+    accent: "#1E2A6E",
     bg: "#EFF6FF",
     tagBg: "#DBEAFE",
     tagColor: "#1E40AF",
@@ -57,7 +57,7 @@ const services = [
     title: "Neurology",
     desc: "Diagnosis and treatment of brain, spine, and nervous system conditions — from migraines to complex neurological disorders.",
     highlights: ["MRI Neuroimaging", "Epilepsy Care", "Stroke Unit"],
-    accent: "#7C3AED",
+    accent: "#6B3FA0",
     bg: "#F5F3FF",
     tagBg: "#EDE9FE",
     tagColor: "#5B21B6",
@@ -113,7 +113,7 @@ const services = [
     title: "Radiology",
     desc: "MRI, CT scan, digital X-ray, and ultrasound — with same-day reports so your treatment begins without delay.",
     highlights: ["3T MRI", "CT Scan", "Same-day Reports"],
-    accent: "#4682A9",
+    accent: "#1E2A6E",
     bg: "#F0F9FF",
     tagBg: "#E0F2FE",
     tagColor: "#0C4A6E",
@@ -145,7 +145,7 @@ const services = [
     title: "Maternity Care",
     desc: "Safe deliveries, prenatal classes, high-risk pregnancy management, and postnatal support for every new mother.",
     highlights: ["Labour Suite", "High-Risk OB", "Postnatal Care"],
-    accent: "#749BC2",
+    accent: "#6B3FA0",
     bg: "#F0F7FF",
     tagBg: "#DBEAFE",
     tagColor: "#1D4ED8",
@@ -235,7 +235,7 @@ function ServiceCard({ service, index }: { service: typeof services[0]; index: n
         <Text
           fontSize="lg"
           fontWeight="700"
-          color={hovered ? service.accent : "#1A2E3E"}
+          color={hovered ? service.accent : "#321a3e"}
           lineHeight="1.2"
           transition="color 0.2s ease"
           letterSpacing="-0.01em"
@@ -290,7 +290,7 @@ export default function ServicesSection() {
   return (
     <Box
       as="section"
-      bg="#F6F9FC"
+      bg="#F3F4FA"
       py={{ base: 16, md: 24 }}
       position="relative"
       overflow="hidden"
@@ -303,7 +303,7 @@ export default function ServicesSection() {
         w="480px"
         h="480px"
         borderRadius="full"
-        bg="radial-gradient(circle, rgba(145,200,228,0.1) 0%, transparent 70%)"
+        bg="radial-gradient(circle, rgba(107,63,160,0.08) 0%, transparent 70%)"
         zIndex={0}
       />
       <Box
@@ -313,7 +313,7 @@ export default function ServicesSection() {
         w="360px"
         h="360px"
         borderRadius="full"
-        bg="radial-gradient(circle, rgba(70,130,169,0.07) 0%, transparent 70%)"
+        bg="radial-gradient(circle, rgba(30,42,110,0.06) 0%, transparent 70%)"
         zIndex={0}
       />
 
@@ -322,13 +322,13 @@ export default function ServicesSection() {
         {/* ── Section Header ── */}
         <VStack align="flex-start" gap={0} mb={14}>
           <HStack gap={3} mb={4}>
-            <Box w="24px" h="2px" bg="#4682A9" borderRadius="full" />
+            <Box w="24px" h="2px" bg="#1E2A6E" borderRadius="full" />
             <Text
               fontSize="11px"
               fontWeight="700"
               letterSpacing="0.2em"
               textTransform="uppercase"
-              color="#4682A9"
+              color="#1E2A6E"
             >
               What We Treat
             </Text>
@@ -350,7 +350,7 @@ export default function ServicesSection() {
                 letterSpacing="-0.025em"
               >
                 Advanced Care,{" "}
-                <Text as="span" color="#4682A9">
+                <Text as="span" color="#6B3FA0">
                   Every Speciality.
                 </Text>
               </Text>
@@ -366,11 +366,11 @@ export default function ServicesSection() {
               borderRadius="full"
               fontSize="sm"
               fontWeight="600"
-              color="#4682A9"
+              color="#1E2A6E"
               variant="outline"
-              borderColor="#4682A944"
+              borderColor="#1E2A6E44"
               flexShrink={0}
-              _hover={{ bg: "#4682A910", borderColor: "#4682A9" }}
+              _hover={{ bg: "#1E2A6E10", borderColor: "#1E2A6E" }}
               transition="all 0.18s ease"
             >
               View All Services →
@@ -385,7 +385,7 @@ export default function ServicesSection() {
             borderRadius="12px"
             overflow="hidden"
             border="1px solid"
-            borderColor="#E2EBF2"
+            borderColor="#E2E5F5"
             bg="white"
           >
             {[
@@ -395,7 +395,7 @@ export default function ServicesSection() {
               { value: "NABH", label: "Accredited" },
             ].map(({ value, label }) => (
               <Box key={label} flex="1" py={4} px={6} textAlign="center">
-                <Text fontSize={{ base: "xl", md: "2xl" }} fontWeight="800" color="#4682A9" lineHeight="1">
+                <Text fontSize={{ base: "xl", md: "2xl" }} fontWeight="800" color="#1E2A6E" lineHeight="1">
                   {value}
                 </Text>
                 <Text fontSize="11px" color="#8FA3B0" fontWeight="500" letterSpacing="0.08em" textTransform="uppercase" mt={1}>
@@ -426,7 +426,7 @@ export default function ServicesSection() {
           mt={14}
           p={8}
           borderRadius="16px"
-          bgGradient="linear(135deg, #4682A9, #749BC2)"
+          bgGradient="linear(135deg, #1E2A6E, #6B3FA0)"
           position="relative"
           overflow="hidden"
         >
@@ -448,53 +448,6 @@ export default function ServicesSection() {
             borderRadius="full"
             bg="whiteAlpha.50"
           />
-          <Flex
-            align="center"
-            justify="space-between"
-            flexWrap="wrap"
-            gap={6}
-            position="relative"
-            zIndex={1}
-          >
-            <VStack align="flex-start" gap={1}>
-              <Text fontSize={{ base: "xl", md: "2xl" }} fontWeight="800" color="#1b3f5b" letterSpacing="-0.01em">
-                Not sure which department you need?
-              </Text>
-              <Text fontSize="sm" color="#0D1F2D">
-                Our care coordinators will guide you to the right specialist — free of charge.
-              </Text>
-            </VStack>
-            <HStack gap={3} flexShrink={0}>
-              <Button
-                h="46px"
-                px={7}
-                borderRadius="full"
-                fontSize="sm"
-                fontWeight="700"
-                bg="white"
-                color="#4682A9"
-                _hover={{ bg: "whiteAlpha.900", transform: "translateY(-1px)" }}
-                _active={{ transform: "translateY(0)" }}
-                transition="all 0.18s ease"
-              >
-                Talk to Us
-              </Button>
-              <Button
-                h="46px"
-                px={7}
-                borderRadius="full"
-                fontSize="sm"
-                fontWeight="600"
-                color="#193951"
-                variant="outline"
-                borderColor="whiteAlpha.400"
-                _hover={{color:'white', bg: "#336184", borderColor: "whiteAlpha.700" }}
-                transition="all 0.18s ease"
-              >
-                Book Appointment
-              </Button>
-            </HStack>
-          </Flex>
         </Box>
 
       </Box>

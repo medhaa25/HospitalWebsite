@@ -472,8 +472,8 @@ function FacilityCard({ facility }: { facility: typeof facilities[0] }) {
           borderRadius="10px"
           overflow="hidden"
           border="1px solid"
-          borderColor="#E0ECF5"
-          divider={<Box w="1px" bg="#E0ECF5" alignSelf="stretch" />}
+          borderColor="#E4D8ED"
+          divider={<Box w="1px" bg="#E4D8ED" alignSelf="stretch" />}
         >
           {facility.specs.map(({ label, value }) => (
             <Box key={label} flex="1" py={3} px={2} textAlign="center" bg={hovered ? `${facility.color}06` : "transparent"} transition="background 0.2s">
@@ -553,21 +553,21 @@ export default function FacilitiesScreen() {
   );
 
   return (
-    <Box as="section" bg="#EEF6FB" minH="100vh" py={{ base: 12, md: 20 }} position="relative" overflow="hidden">
+    <Box as="section" bg="#e4d5ea" minH="100vh" py={{ base: 12, md: 20 }} position="relative" overflow="hidden">
 
       {/* Background blobs */}
       <Box position="absolute" top="-100px" right="-100px" w="500px" h="500px" borderRadius="full"
-        style={{ background: "radial-gradient(circle, rgba(145,200,228,0.12) 0%, transparent 70%)" }} zIndex={0} />
+        style={{ background: "radial-gradient(circle, rgba(177,138,209,0.14) 0%, transparent 70%)" }} zIndex={0} />
       <Box position="absolute" bottom="-80px" left="-80px" w="400px" h="400px" borderRadius="full"
-        style={{ background: "radial-gradient(circle, rgba(70,130,169,0.08) 0%, transparent 70%)" }} zIndex={0} />
+        style={{ background: "radial-gradient(circle, rgba(107,63,160,0.1) 0%, transparent 70%)" }} zIndex={0} />
 
       <Box maxW="1200px" mx="auto" px={{ base: 6, md: 12 }} position="relative" zIndex={1}>
 
         {/* ── Header ── */}
         <VStack align="flex-start" gap={0} mb={12}>
           <HStack gap={3} mb={4}>
-            <Box w="24px" h="2px" bg="#4682A9" borderRadius="full" />
-            <Text fontSize="11px" fontWeight="700" letterSpacing="0.2em" textTransform="uppercase" color="#4682A9">
+            <Box w="24px" h="2px" bg="#6B3FA0" borderRadius="full" />
+            <Text fontSize="11px" fontWeight="700" letterSpacing="0.2em" textTransform="uppercase" color="#6B3FA0">
               Infrastructure
             </Text>
           </HStack>
@@ -582,7 +582,7 @@ export default function FacilitiesScreen() {
                 letterSpacing="-0.025em"
               >
                 Built for{" "}
-                <Text as="span" color="#4682A9">
+                <Text as="span" color="#6B3FA0">
                   Every Moment.
                 </Text>
               </Text>
@@ -599,7 +599,7 @@ export default function FacilitiesScreen() {
             borderRadius="14px"
             overflow="hidden"
             border="1.5px solid"
-            borderColor="#C8DFF0"
+            borderColor="#DCC8EA"
             bg="white"
             mb={8}
           >
@@ -611,11 +611,11 @@ export default function FacilitiesScreen() {
                   px={4}
                   textAlign="center"
                   borderRight={i < stats.length - 1 ? "1px solid" : "none"}
-                  borderColor="#E0ECF5"
+                  borderColor="#E4D8ED"
                   borderBottom={{ base: i < 3 ? "1px solid" : "none", md: "none" }}
                   _last={{ borderRight: "none" }}
                 >
-                  <Text fontSize={{ base: "xl", md: "2xl" }} fontWeight="800" color="#4682A9" lineHeight="1">
+                  <Text fontSize={{ base: "xl", md: "2xl" }} fontWeight="800" color="#6B3FA0" lineHeight="1">
                     {value}
                   </Text>
                   <Text fontSize="10px" color="#8BAEC4" fontWeight="500" letterSpacing="0.08em" textTransform="uppercase" mt={1}>
@@ -631,9 +631,9 @@ export default function FacilitiesScreen() {
             overflowX="auto"
             w="100%"
             pb={2}
-            sx={{
+            css={{
               "&::-webkit-scrollbar": { height: "3px" },
-              "&::-webkit-scrollbar-thumb": { bg: "#C8DFF0", borderRadius: "full" },
+              "&::-webkit-scrollbar-thumb": { background: "#DCC8EA", borderRadius: "9999px" },
             }}
           >
             <HStack gap={2} minW="max-content">
@@ -647,11 +647,11 @@ export default function FacilitiesScreen() {
                     borderRadius="full"
                     fontSize="xs"
                     fontWeight={active ? "700" : "600"}
-                    bg={active ? "#4682A9" : "white"}
+                    bg={active ? "#6B3FA0" : "white"}
                     color={active ? "white" : "#6B8EA8"}
                     border="1.5px solid"
-                    borderColor={active ? "#4682A9" : "#C8DFF0"}
-                    _hover={{ bg: active ? "#3a6e94" : "#EEF6FB", borderColor: active ? "#3a6e94" : "#91C8E4" }}
+                    borderColor={active ? "#6B3FA0" : "#DCC8EA"}
+                    _hover={{ bg: active ? "#5a3486" : "#F5F0FA", borderColor: active ? "#5a3486" : "#B18AD1" }}
                     onClick={() => setActiveCategory(cat)}
                     transition="all 0.18s ease"
                     flexShrink={0}
@@ -681,94 +681,6 @@ export default function FacilitiesScreen() {
             <FacilityCard key={facility.id} facility={facility} />
           ))}
         </Grid>
-
-        {/* ── Bottom CTA ── */}
-        <Box
-          mt={16}
-          p={{ base: 7, md: 10 }}
-          borderRadius="20px"
-          bg="white"
-          border="1.5px solid"
-          borderColor="#C8DFF0"
-          boxShadow="0 4px 32px rgba(70,130,169,0.08)"
-          position="relative"
-          overflow="hidden"
-        >
-          {/* Decorative ring */}
-          <Box
-            position="absolute"
-            right="-60px"
-            top="-60px"
-            w="240px"
-            h="240px"
-            borderRadius="full"
-            border="40px solid"
-            borderColor="#EEF6FB"
-            zIndex={0}
-          />
-
-          <Flex align="center" justify="space-between" flexWrap="wrap" gap={8} position="relative" zIndex={1}>
-            <HStack gap={5} align="flex-start">
-              <Box
-                w="56px"
-                h="56px"
-                borderRadius="14px"
-                bg="#EEF6FB"
-                border="1.5px solid"
-                borderColor="#C8DFF0"
-                display="flex"
-                alignItems="center"
-                justifyContent="center"
-                flexShrink={0}
-                color="#4682A9"
-              >
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
-                </svg>
-              </Box>
-              <VStack align="flex-start" gap={1}>
-                <Text fontSize={{ base: "lg", md: "xl" }} fontWeight="800" color="#1A2E3E" letterSpacing="-0.01em">
-                  Want a facility tour before admission?
-                </Text>
-                <Text fontSize="sm" color="#6B8EA8" maxW="400px" lineHeight="1.6">
-                  Visit us in person or speak to our patient coordinator — we'll walk you through everything so you feel at home.
-                </Text>
-              </VStack>
-            </HStack>
-
-            <HStack gap={3} flexShrink={0}>
-              <Button
-                h="46px"
-                px={7}
-                borderRadius="full"
-                fontSize="sm"
-                fontWeight="700"
-                bg="#4682A9"
-                color="white"
-                boxShadow="0 4px 16px rgba(70,130,169,0.3)"
-                _hover={{ bg: "#3a6e94", transform: "translateY(-1px)", boxShadow: "0 6px 24px rgba(70,130,169,0.4)" }}
-                _active={{ transform: "translateY(0)" }}
-                transition="all 0.18s ease"
-              >
-                Book a Tour
-              </Button>
-              <Button
-                h="46px"
-                px={7}
-                borderRadius="full"
-                fontSize="sm"
-                fontWeight="600"
-                variant="outline"
-                borderColor="#C8DFF0"
-                color="#4682A9"
-                _hover={{ bg: "#EEF6FB", borderColor: "#4682A9" }}
-                transition="all 0.18s ease"
-              >
-                Call Us
-              </Button>
-            </HStack>
-          </Flex>
-        </Box>
 
       </Box>
     </Box>

@@ -88,11 +88,11 @@ function FooterHeading({ children }: { children: React.ReactNode }) {
         fontWeight="700"
         letterSpacing="0.18em"
         textTransform="uppercase"
-        color="#91C8E4"
+        color="#8FA0DB"
       >
         {children}
       </Text>
-      <Box w="28px" h="2px" bgGradient="linear(to-r, #91C8E4, #749BC2)" borderRadius="full" mt={1} />
+      <Box w="28px" h="2px" bgGradient="linear(to-r, #8FA0DB, #6B3FA0)" borderRadius="full" mt={1} />
     </VStack>
   );
 }
@@ -113,18 +113,18 @@ function ContactRow({
   return (
     <HStack gap={3} align="flex-start">
       <Box
-        color={highlight ? "#91C8E4" : "#749BC2"}
+        color={highlight ? "#8FA0DB" : "#5C6BAE"}
         mt="2px"
         flexShrink={0}
       >
         {icon}
       </Box>
       <VStack align="flex-start" gap={0}>
-        <Text fontSize="10px" letterSpacing="0.1em" textTransform="uppercase" color="#749BC2" fontWeight="600">
+        <Text fontSize="10px" letterSpacing="0.1em" textTransform="uppercase" color="#5C6BAE" fontWeight="600">
           {label}
         </Text>
         {href ? (
-          <Link href={href} color={highlight ? "white" : "whiteAlpha.800"} fontSize="sm" fontWeight={highlight ? "700" : "400"} _hover={{ color: "#91C8E4" }} transition="color 0.15s">
+          <Link href={href} color={highlight ? "white" : "whiteAlpha.800"} fontSize="sm" fontWeight={highlight ? "700" : "400"} _hover={{ color: "#8FA0DB" }} transition="color 0.15s">
             {value}
           </Link>
         ) : (
@@ -141,10 +141,10 @@ function ContactRow({
 
 export default function Footer() {
   return (
-    <Box as="footer" bg="#0D1F2D" color="whiteAlpha.700">
+    <Box as="footer" bg="#0A0E2A" color="whiteAlpha.700">
 
       {/* ── Emergency Banner ─────────────────────────────────── */}
-      <Box bgGradient="linear(135deg, #C0392B, #922B21)" py={3} px={8}>
+      <Box bgGradient="linear(135deg, #E4322E, #9D1712)" py={3} px={8}>
         <Flex
           maxW="1200px"
           mx="auto"
@@ -188,12 +188,12 @@ export default function Footer() {
           {/* Col 1 — Brand + Contact */}
           <GridItem>
             <HStack gap={2} mb={1}>
-              <Box w="6px" h="22px" borderRadius="full" bgGradient="linear(to-b, #91C8E4, #4682A9)" />
+              <Box w="6px" h="22px" borderRadius="full" bgGradient="linear(to-b, #8FA0DB, #1E2A6E)" />
               <Text fontSize="lg" fontWeight="800" letterSpacing="0.12em" color="white" textTransform="uppercase">
                 Uttara Care
               </Text>
             </HStack>
-            <Text fontSize="9px" letterSpacing="0.3em" color="#749BC2" fontWeight="500" textTransform="uppercase" pl="14px" mb={5}>
+            <Text fontSize="9px" letterSpacing="0.3em" color="#5C6BAE" fontWeight="500" textTransform="uppercase" pl="14px" mb={5}>
               Advanced Healthcare
             </Text>
 
@@ -219,13 +219,13 @@ export default function Footer() {
                   href="#"
                   fontSize="sm"
                   color="whiteAlpha.700"
-                  _hover={{ color: "#91C8E4", pl: "4px" }}
+                  _hover={{ color: "#8FA0DB", pl: "4px" }}
                   transition="all 0.15s ease"
                   display="flex"
                   alignItems="center"
                   gap={2}
                 >
-                  <Box w="4px" h="4px" borderRadius="full" bg="#4682A9" flexShrink={0} />
+                  <Box w="4px" h="4px" borderRadius="full" bg="#1E2A6E" flexShrink={0} />
                   {item}
                 </Link>
               ))}
@@ -242,13 +242,13 @@ export default function Footer() {
                   href="#"
                   fontSize="sm"
                   color="whiteAlpha.700"
-                  _hover={{ color: "#91C8E4", pl: "4px" }}
+                  _hover={{ color: "#8FA0DB", pl: "4px" }}
                   transition="all 0.15s ease"
                   display="flex"
                   alignItems="center"
                   gap={2}
                 >
-                  <Box w="4px" h="4px" borderRadius="full" bg="#4682A9" flexShrink={0} />
+                  <Box w="4px" h="4px" borderRadius="full" bg="#1E2A6E" flexShrink={0} />
                   {item}
                 </Link>
               ))}
@@ -272,7 +272,7 @@ export default function Footer() {
                 borderRadius="md"
                 color="white"
                 _placeholder={{ color: "whiteAlpha.400" }}
-                _focus={{ borderColor: "#91C8E4", boxShadow: "0 0 0 1px #91C8E4" }}
+                _focus={{ borderColor: "#8FA0DB", boxShadow: "0 0 0 1px #8FA0DB" }}
                 h="40px"
                 px={4}
                 fontSize="sm"
@@ -284,8 +284,8 @@ export default function Footer() {
                 fontWeight="600"
                 letterSpacing="0.05em"
                 color="white"
-                bgGradient="linear(135deg, #4682A9, #749BC2)"
-                _hover={{ bgGradient: "linear(135deg, #3a6e94, #5f8aad)", transform: "translateY(-1px)" }}
+                bgGradient="linear(135deg, #1E2A6E, #6B3FA0)"
+                _hover={{ bgGradient: "linear(135deg, #182258, #5a3486)", transform: "translateY(-1px)" }}
                 _active={{ transform: "translateY(0)" }}
                 transition="all 0.18s ease"
               >
@@ -351,7 +351,7 @@ export default function Footer() {
                 border="1px solid"
                 borderColor="whiteAlpha.200"
                 color="whiteAlpha.500"
-                _hover={{ color: "#91C8E4", borderColor: "#91C8E4", bg: "whiteAlpha.50" }}
+                _hover={{ color: "#8FA0DB", borderColor: "#8FA0DB", bg: "whiteAlpha.50" }}
                 transition="all 0.18s ease"
               >
                 {icon}
@@ -362,7 +362,7 @@ export default function Footer() {
           {/* Legal links */}
           <HStack gap={4} >
             {["Privacy Policy", "Terms of Use", "Disclaimer"].map((item) => (
-              <Link key={item} href="#" fontSize="xs" color="whiteAlpha.400" _hover={{ color: "#91C8E4" }} transition="color 0.15s">
+              <Link key={item} href="#" fontSize="xs" color="whiteAlpha.400" _hover={{ color: "#8FA0DB" }} transition="color 0.15s">
                 {item}
               </Link>
             ))}
@@ -371,7 +371,7 @@ export default function Footer() {
       </Box>
 
       {/* Bottom gradient accent */}
-      <Box h="3px" bgGradient="linear(to-r, #4682A9, #91C8E4, #749BC2)" />
+      <Box h="3px" bgGradient="linear(to-r, #1E2A6E, #6B3FA0, #E4322E)" />
     </Box>
   );
 }
